@@ -1,4 +1,4 @@
-<!-- Cards are built by scripts/build.py. Stats refresh daily via .github/workflows/profile-stats.yml -->
+<!-- Cards are built by scripts/build.py -->
 
 <p align="center">
   <a href="https://nabeel788.vercel.app">
@@ -25,7 +25,7 @@
 
 ### About
 
-I'm a full stack engineer from Lahore with 3.5+ years of experience shipping production web applications. Most of my work sits on a **Laravel** back end with **Vue** or **React** on the front, wired to the services a real product needs: REST APIs, payments with **Stripe**, cloud infrastructure on **AWS**, and a long list of third-party integrations.
+I'm a full stack engineer with 3.5+ years of experience shipping production web applications. Most of my work sits on a **Laravel** back end with **Vue** or **React** on the front, wired to the services a real product needs: REST APIs, payments with **Stripe**, cloud infrastructure on **AWS**, and a long list of third-party integrations. I've built marketplaces, booking websites, EPOS systems and SaaS tools for clients.
 
 Lately my focus is practical AI: using the **OpenAI API** and LLMs to build features people actually use, such as document parsing, content generation and smarter workflows, rather than demos.
 
@@ -52,12 +52,20 @@ Selected client projects. The code is private, so details live on my [portfolio]
 
 <p align="left">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects/clinicfill-dark.svg">
+    <img src="assets/projects/clinicfill-light.svg" width="410" alt="ClinicFill — UK clinic cover marketplace. Compliance-aware onboarding, staff bank and structured bookings.">
+  </picture>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/projects/freecvtool-dark.svg">
     <img src="assets/projects/freecvtool-light.svg" width="410" alt="FreeCVTool — AI resume builder. Laravel, Vue.js, Google Document AI, Nubela API.">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/projects/nowpatient-dark.svg">
     <img src="assets/projects/nowpatient-light.svg" width="410" alt="NowPatient — telehealth platform. Laravel, Vue.js, Livewire, Filament, Azure sign-in, Slack webhooks.">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects/holidayhunters-dark.svg">
+    <img src="assets/projects/holidayhunters-light.svg" width="410" alt="Holiday Hunters — travel booking. iVector API, PPS payments.">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/projects/climbseo-dark.svg">
@@ -69,28 +77,7 @@ Selected client projects. The code is private, so details live on my [portfolio]
   </picture>
 </p>
 
-<br>
-
-### GitHub activity
-
-<p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/overview-dark.svg">
-    <img src="assets/stats/overview-light.svg" width="410" alt="GitHub contribution statistics">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/streak-dark.svg">
-    <img src="assets/stats/streak-light.svg" width="410" alt="Contribution streak">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/activity-dark.svg">
-    <img src="assets/stats/activity-light.svg" width="410" alt="Contributions by year">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/languages-dark.svg">
-    <img src="assets/stats/languages-light.svg" width="410" alt="Top languages">
-  </picture>
-</p>
+Also built: **EPOS systems** and **booking websites** for businesses.
 
 <br>
 
