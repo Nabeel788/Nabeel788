@@ -6,7 +6,7 @@
       <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.svg">
       <source media="(max-width: 600px)" srcset="assets/banner-mobile-light.svg">
       <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-      <img src="assets/banner-light.svg" width="100%" alt="Nabeel Ahmad — Full Stack Engineer | AI Enthusiast. Scalable web applications and practical AI-powered products, built with Laravel, Python, React and the OpenAI API.">
+      <img src="assets/banner-light.svg" width="100%" alt="Nabeel Ahmad — Full Stack Engineer | AI Enthusiast. Scalable web applications and practical AI-powered products, built with Laravel, Python, React and LLM agents.">
     </picture>
   </a>
 </p>
@@ -27,7 +27,7 @@
 
 I'm a full stack engineer with 3.5+ years of experience shipping production web applications. Most of my work sits on a **Laravel** back end with **Vue** or **React** on the front, wired to the services a real product needs: REST APIs, payments with **Stripe**, cloud infrastructure on **AWS**, and a long list of third-party integrations. I've built marketplaces, booking websites, EPOS systems and SaaS tools for clients.
 
-Lately my focus is practical AI: using the **OpenAI API** and LLMs to build features people actually use, such as document parsing, content generation and smarter workflows, rather than demos.
+On the AI side, I build agents, not just chat wrappers. I've built my own **AI agent** in **Python** with **retrieval-augmented generation (RAG)**, **vector search** over embeddings, and **tool calling** so it can act on real systems rather than only answer questions. In client projects I use the **OpenAI API** and LLMs for document parsing, content generation and automated workflows.
 
 <br>
 
@@ -40,7 +40,7 @@ Lately my focus is practical AI: using the **OpenAI API** and LLMs to build feat
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stack-ai-cloud-dark.svg">
-    <img src="assets/stack-ai-cloud-light.svg" width="410" alt="AI: OpenAI API, LLM integrations. Cloud and DevOps: AWS, Docker. Tools and payments: Git, Stripe.">
+    <img src="assets/stack-ai-cloud-light.svg" width="410" alt="AI: OpenAI API, Python; agents, RAG and tool calling. Cloud and DevOps: AWS, Docker. Tools and payments: Git, Stripe.">
   </picture>
 </p>
 
@@ -84,7 +84,8 @@ Also built: **EPOS systems** and **booking websites** for businesses.
 ### Currently working on
 
 - **Full-stack products**: end-to-end features from database design and APIs to polished front ends.
-- **AI and machine learning**: LLM-powered features with the OpenAI API, and Python services with FastAPI.
+- **AI agents**: tool-using agents with RAG and vector search, built in Python and served with FastAPI.
+- **AI and machine learning**: LLM-powered features with the OpenAI API, from prototypes to production.
 - **Modern engineering practice**: cleaner architecture, containerised deployments and better tooling.
 
 <br>

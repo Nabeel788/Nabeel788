@@ -26,7 +26,7 @@ STACK = {
         ("Database", ["MySQL", "PostgreSQL"]),
     ],
     "stack-ai-cloud": [
-        ("AI", ["OpenAI"], "LLM integrations · AI features"),
+        ("AI", ["OpenAI", "Python"], "Agents · RAG · Tools"),
         ("Cloud & DevOps", ["AWS", "Docker"]),
         ("Tools & Payments", ["Git", "Stripe"]),
     ],
@@ -132,7 +132,7 @@ def build_banner():
              + f'<text x="349" y="204" font-family="{FONT}" font-size="30" font-weight="400" fill="{t["muted"]}">|</text>'
              + txt(372, 204, "AI Enthusiast", t, 30, "accent", 500),
              txt(64, 254, "Scalable web applications and practical AI-powered products,", t, 19, "muted"),
-             txt(64, 280, "built with Laravel, Python, React and the OpenAI API.", t, 19, "muted")]
+             txt(64, 280, "built with Laravel, Python, React and LLM agents.", t, 19, "muted")]
         # terminal-style card on the right
         cx, cy, cw, ch = 846, 70, 290, 190
         b.append(f'<rect x="{cx}" y="{cy}" width="{cw}" height="{ch}" rx="12" fill="{t["bg"]}" '
@@ -142,7 +142,7 @@ def build_banner():
         b.append(txt(cx + cw - 18, cy + 27, "profile.json", t, 12, "muted", 400, MONO, "end"))
         b.append(f'<line x1="{cx}" x2="{cx+cw}" y1="{cy+42}" y2="{cy+42}" stroke="{t["border"]}"/>')
         rows = [("role", '"full-stack"'), ("backend", '"laravel, fastapi"'),
-                ("frontend", '"react, next, vue"'), ("ai", '"openai, llms"'), ("cloud", '"aws, docker"')]
+                ("frontend", '"react, next, vue"'), ("ai", '"agents, rag, llms"'), ("cloud", '"aws, docker"')]
         for i, (k, v) in enumerate(rows):
             y = cy + 72 + i * 25
             b.append(f'<text x="{cx+22}" y="{y}" font-family="{MONO}" font-size="14">'
@@ -167,7 +167,7 @@ def build_banner_mobile():
              txt(40, 236, "AI Enthusiast", t, 32, "accent", 500),
              txt(40, 296, "Scalable web apps and practical AI", t, 23, "muted"),
              txt(40, 328, "products with Laravel, Python, React", t, 23, "muted"),
-             txt(40, 356, "and the OpenAI API.", t, 23, "muted")]
+             txt(40, 356, "and LLM agents.", t, 23, "muted")]
         write("banner-mobile", name, "".join(b), w, h, "Nabeel Ahmad — Full Stack Engineer | AI Enthusiast")
 
 
