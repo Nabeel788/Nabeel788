@@ -1,0 +1,41 @@
+name: Profile stats
+
+on:
+  schedule:
+    - cron: "37 1 * * *"   # daily, 06:37 PKT
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+    paths:
+      - "scripts/build.py"
+      - ".github/workflows/profile-stats.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-stats
+  cancel-in-progress: true
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build stats cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional: add a PROFILE_TOKEN secret (classic PAT, scope "repo")
+          # to include private repositories in the language breakdown.
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+        run: python3 scripts/build.py stats
+
+      - name: Commit if changed
+        run: |
+          git add assets/stats
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh profile stats"
+          git push

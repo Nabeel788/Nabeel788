@@ -1,31 +1,112 @@
-<h1 align="center">Hi 👋, I'm Nabeel Ahmad</h1>
-<h3 align="center">A passionate Back-End developer from Pakiatan</h3>
-<img src="https://media.giphy.com/media/K5kfQExKk731K/giphy.gif"  width="450px" align="right" alt="ss">
+<!-- Cards are built by scripts/build.py. Stats refresh daily via .github/workflows/profile-stats.yml -->
 
-- 🌱 I’m currently learning **HTML, CSS, JavaScript, Php, Laravel,Rest API, Amazon Web Services (AWS)**
-
-- 👨‍💻 All of my projects are available at [https://www.linkedin.com/in/nabeel788/](https://www.linkedin.com/in/nabeel788/)
-
-- 📝 I regularly write articles on [https://nabeel788.vercel.app/](https://nabeel788.vercel.app/)
-
-- 💬 Ask me about **AWS, PHP Or Laravel**
-
-- 📫 How to reach me **nabeeldevelops@gmail.com**
-
-- 📄 Know about my experiences [https://nabeel788.vercel.app/develops/assets/nabeel_resume.pdf](https://nabeel788.vercel.app/develops/assets/nabeel_resume.pdf)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/nabeel788" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nabeel788" height="30" width="40" /></a>
-<a href="https://fb.com/nabeel0788" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="nabeel0788" height="30" width="40" /></a>
-<a href="https://instagram.com/nabeelking788" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="nabeelking788" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://nabeel788.vercel.app">
+    <picture>
+      <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.svg">
+      <source media="(max-width: 600px)" srcset="assets/banner-mobile-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+      <img src="assets/banner-light.svg" width="100%" alt="Nabeel Ahmad — Full Stack Engineer | AI Enthusiast. Scalable web applications and practical AI-powered products, built with Laravel, Python, React and the OpenAI API.">
+    </picture>
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">  <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://laravel.com/img/logomark.min.svg" alt="laravel" width="40" height="40"/> </a>  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a>  <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a>  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a><a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a>  </p>
+<p align="center">
+  <a href="https://nabeel788.vercel.app"><b>Portfolio</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/nabeel788/"><b>LinkedIn</b></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:nabeeldevelops@gmail.com"><b>Email</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://nabeel788.vercel.app/develops/assets/nabeel_resume.pdf"><b>Résumé</b></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=nabeel788&show_icons=true&locale=en&layout=compact" alt="nabeel788" /></p>
+<br>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=nabeel788&show_icons=true&locale=en" alt="nabeel788" /></p>
+### About
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=nabeel788&" alt="nabeel788" /></p>
+I'm a full stack engineer from Lahore with 3.5+ years of experience shipping production web applications. Most of my work sits on a **Laravel** back end with **Vue** or **React** on the front, wired to the services a real product needs: REST APIs, payments with **Stripe**, cloud infrastructure on **AWS**, and a long list of third-party integrations.
+
+Lately my focus is practical AI: using the **OpenAI API** and LLMs to build features people actually use, such as document parsing, content generation and smarter workflows, rather than demos.
+
+<br>
+
+### Tech stack
+
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-core-dark.svg">
+    <img src="assets/stack-core-light.svg" width="410" alt="Backend: Laravel, PHP, Python, FastAPI. Frontend: React, Next.js, Vue.js. Database: MySQL, PostgreSQL.">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-ai-cloud-dark.svg">
+    <img src="assets/stack-ai-cloud-light.svg" width="410" alt="AI: OpenAI API, LLM integrations. Cloud and DevOps: AWS, Docker. Tools and payments: Git, Stripe.">
+  </picture>
+</p>
+
+<br>
+
+### Featured work
+
+Selected client projects. The code is private, so details live on my [portfolio](https://nabeel788.vercel.app).
+
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects/freecvtool-dark.svg">
+    <img src="assets/projects/freecvtool-light.svg" width="410" alt="FreeCVTool — AI resume builder. Laravel, Vue.js, Google Document AI, Nubela API.">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects/nowpatient-dark.svg">
+    <img src="assets/projects/nowpatient-light.svg" width="410" alt="NowPatient — telehealth platform. Laravel, Vue.js, Livewire, Filament, Azure sign-in, Slack webhooks.">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects/climbseo-dark.svg">
+    <img src="assets/projects/climbseo-light.svg" width="410" alt="ClimbSEO — SEO analysis tool. Full-stack Laravel, SpyFu API, AI.">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/projects/landperc-dark.svg">
+    <img src="assets/projects/landperc-light.svg" width="410" alt="LandPerc — septic permit management. PHP, Concrete CMS, Monday.com API.">
+  </picture>
+</p>
+
+<br>
+
+### GitHub activity
+
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/overview-dark.svg">
+    <img src="assets/stats/overview-light.svg" width="410" alt="GitHub contribution statistics">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/streak-dark.svg">
+    <img src="assets/stats/streak-light.svg" width="410" alt="Contribution streak">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/activity-dark.svg">
+    <img src="assets/stats/activity-light.svg" width="410" alt="Contributions per month over the last 12 months">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/languages-dark.svg">
+    <img src="assets/stats/languages-light.svg" width="410" alt="Top languages">
+  </picture>
+</p>
+
+<br>
+
+### Currently working on
+
+- **Full-stack products**: end-to-end features from database design and APIs to polished front ends.
+- **AI and machine learning**: LLM-powered features with the OpenAI API, and Python services with FastAPI.
+- **Modern engineering practice**: cleaner architecture, containerised deployments and better tooling.
+
+<br>
+
+### Let's connect
+
+Open to interesting projects and conversations. The fastest way to reach me is email or LinkedIn.
+
+- **Portfolio** · [nabeel788.vercel.app](https://nabeel788.vercel.app)
+- **LinkedIn** · [linkedin.com/in/nabeel788](https://www.linkedin.com/in/nabeel788/)
+- **GitHub** · [github.com/Nabeel788](https://github.com/Nabeel788)
+- **Email** · [nabeeldevelops@gmail.com](mailto:nabeeldevelops@gmail.com)
