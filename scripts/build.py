@@ -269,15 +269,20 @@ def streaks(days, today):
 def build_stats(days, langs, repo_count, include_private):
     today = dt.date.today()
     total = sum(days.values())
-    year_ago = (today - dt.timedelta(days=365)).isoformat()
-    last_year = sum(v for k, v in days.items() if k > year_ago)
     cur, longest = streaks(days, today)
-    active = sum(1 for k, v in days.items() if k > year_ago and v)
 
     # --- overview card
     h = 178
-    cells = [("Total contributions", f"{total:,}"), ("Last 12 months", f"{last_year:,}"),
-             ("Active days (12 mo)", f"{active}"), ("Repositories", f"{repo_count}")]
+    by_year = {}
+    for k, v in days.items():
+        by_year[int(k[:4])] = by_year.get(int(k[:4]), 0) + v
+    years_active = sorted(y for y, v in by_year.items() if v)
+    since = str(years_active[0]) if years_active else "—"
+    busiest = max(years_active, key=lambda y: by_year[y]) if years_active else None
+    cells = [("Total contributions", f"{total:,}"), ("Contributing since", since),
+             (f"Busiest year ({busiest})" if busiest else "Busiest year",
+              f"{by_year[busiest]:,}" if busiest else "—"),
+             ("Public repositories" if not include_private else "Repositories", f"{repo_count}")]
     for name, t in THEMES.items():
         b = [card(t, CARD_W, h), heading(t, "Contributions")]
         for i, (label, val) in enumerate(cells):
@@ -336,29 +341,25 @@ def build_stats(days, langs, repo_count, include_private):
         write("stats/languages", name, "".join(b), CARD_W, h,
               "Top languages: " + ", ".join(f"{l} {s / tot * 100:.1f}%" for l, (s, _) in top))
 
-    # --- activity card: monthly totals, last 12 months
-    months = []
-    y, m = today.year, today.month
-    for _ in range(12):
-        months.append((y, m))
-        y, m = (y, m - 1) if m > 1 else (y - 1, 12)
-    months.reverse()
-    totals = [sum(v for k, v in days.items() if k.startswith(f"{yy}-{mm:02d}")) for yy, mm in months]
-    peak = max(totals) or 1
+    # --- activity card: contributions per year
+    yrs = list(range(years_active[0], today.year + 1)) if years_active else [today.year]
+    vals = [by_year.get(y, 0) for y in yrs]
+    peak = max(vals) or 1
+    n = len(yrs)
+    gap = 14
+    bw = min(64, (CARD_W - 48 - gap * (n - 1)) / n)
     for name, t in THEMES.items():
-        b = [card(t, CARD_W, h), heading(t, "Activity · last 12 months"),
-             txt(CARD_W - 24, 34, f"{last_year:,} contributions", t, 11.5, "muted", 400, anchor="end")]
-        bw, gap, base, top_h = 24, 6, 146, 90
-        for i, ((yy, mm), v) in enumerate(zip(months, totals)):
+        b = [card(t, CARD_W, h), heading(t, "Contributions by year")]
+        base, top_h = 142, 72
+        for i, (y, v) in enumerate(zip(yrs, vals)):
             x = 24 + i * (bw + gap)
             bh = max(3, top_h * v / peak)
-            b.append(f'<rect x="{x}" y="{base-bh:.1f}" width="{bw}" height="{bh:.1f}" rx="4" '
-                     f'fill="{t["accent"]}" opacity="{0.35 + 0.65 * v / peak:.2f}"><title>{v}</title></rect>')
-            b.append(txt(x + bw / 2, base + 18, dt.date(yy, mm, 1).strftime("%b")[0], t, 10.5, "muted",
-                         anchor="middle"))
+            b.append(f'<rect x="{x:.1f}" y="{base-bh:.1f}" width="{bw:.1f}" height="{bh:.1f}" rx="5" '
+                     f'fill="{t["accent"]}" opacity="{0.35 + 0.65 * v / peak:.2f}"/>')
+            b.append(txt(x + bw / 2, base - bh - 8, f"{v:,}", t, 12, "text", 600, anchor="middle"))
+            b.append(txt(x + bw / 2, base + 20, y, t, 11.5, "muted", anchor="middle"))
         write("stats/activity", name, "".join(b), CARD_W, h,
-              "Monthly contributions: " + ", ".join(f"{dt.date(yy, mm, 1):%b %Y} {v}"
-                                                     for (yy, mm), v in zip(months, totals)))
+              "Contributions by year: " + ", ".join(f"{y} {v}" for y, v in zip(yrs, vals)))
 
 
 def main():
@@ -372,7 +373,7 @@ def main():
         build_stats(days, langs, count, bool(private_token))
     elif mode == "placeholder":  # shown only until the first workflow run
         for slug, label in [("overview", "Contributions"), ("streak", "Streak"),
-                            ("activity", "Activity · last 12 months"), ("languages", "Top languages")]:
+                            ("activity", "Contributions by year"), ("languages", "Top languages")]:
             for name, t in THEMES.items():
                 write(f"stats/{slug}", name, card(t, CARD_W, 178) + heading(t, label)
                       + txt(24, 100, "Updating…", t, 15, "muted"), CARD_W, 178, f"{label}: updating")

@@ -84,7 +84,7 @@ Selected client projects. The code is private, so details live on my [portfolio]
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats/activity-dark.svg">
-    <img src="assets/stats/activity-light.svg" width="410" alt="Contributions per month over the last 12 months">
+    <img src="assets/stats/activity-light.svg" width="410" alt="Contributions by year">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats/languages-dark.svg">
